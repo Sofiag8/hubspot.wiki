@@ -1,1 +1,1 @@
- Custom Code [Contact/Account] Pass the Activities from Contact Records to associated Accounts and associated Household
+ Custom Code [Contact/Account] Pass the Activities from Contact Records to associated Accounts and associated Custom Object (Household)
